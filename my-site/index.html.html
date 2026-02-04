@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>Python 課程二測驗</title>
+  <style>
+    body { font-family: sans-serif; line-height: 1.6; padding: 30px; }
+    .question { margin-bottom: 30px; }
+    .options label { display: block; margin: 4px 0; cursor: pointer; }
+    .correct { color: green; font-weight: bold; }
+    .incorrect { color: red; font-weight: bold; }
+    button { margin-top: 10px; }
+    pre { background: #4590e65d; border: 1px solid #ccc; padding: 10px; overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <h1>Python 課程二測驗</h1>
+
+  <form id="quizForm">
+    <!-- Q1 -->
+    <div class="question">
+      <pre><h3>01: 執行下列程式碼的輸出為何？
+        list_1 = [1, 2, 3]
+        list_2 = [4, 5, 6]
+        list_3 = list_1 + list_2
+        list_4 = list_3 * 2
+        print(list_4)</h3></pre>
+      <div class="options">
+        <label><input type="radio" name="q1" value="A"> A: [[1, 2, 3], [4, 5, 6], [1, 2, 3], [4, 5, 6]]</label>
+        <label><input type="radio" name="q1" value="B"> B: [4, 10, 18]</label>
+        <label><input type="radio" name="q1" value="C"> C: [1, 2, 3, 4, 5, 6, 1, 2, 3, 4, 5, 6]</label>
+        <label><input type="radio" name="q1" value="D"> D: [[1, 2, 3, 4, 5, 6], [1, 2, 3, 4, 5, 6]]</label>
+      </div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="question">
+      <pre><h3>02: 你是運動App的程式設計師。你必須製作一個函式為跑者計
+    算步數，所謂步數就是每公里所花的時間就是步數。輸出
+    結果必須盡可能精準。要如何完成程式碼?
+    其中距離轉換為浮點數，分秒的輸入直都要轉換成整數。
+        
+      distance = (1) (input(“Enter the distance traveled in meters”))
+      distance_kms = distance / 1000
+      time_minute = (2) (input(“Enter the time elapsed in minutes”))
+      time_sec = (3) (input(“Enter the time elapsed in seconds”))
+      time = time_minute * 60 + time_sec
+      pace = time / distance_kms
+      print(“The average velocity is” ,str((pace//60))+ “: str((pace%60)))
+    以上空格分別要填入為?
+      1: ___, 2: ___, 3: ___</h3></pre>
+      <div class="options">
+        <label><input type="checkbox" name="q2" value="A"> A: float, int, int</label>
+        <label><input type="checkbox" name="q2" value="B"> B: int, int, int</label>
+        <label><input type="checkbox" name="q2" value="C"> C: float, float, float</label>
+      </div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="question">
+      <pre><h3>03: 高年級的老師要製作一份報表來顯示這次考試班上所有學
+    生的平均分數。報表必須去除平均分數的小數部分。每個
+    正確的答案都提供了一個完整的解決方案。你應該使用哪
+    兩個程式碼片段?
+    去除平均分數的小數部分，應使用哪些片段？
+      A: float(全班總分 // 全班人數)
+      B: int(全班總分 / 全班人數)
+      C: float(全班總分 ** 全班人數)
+      D: 全班總分 // 全班人數</h3></pre>
+      <div class="options">
+        <label><input type="checkbox" name="q3" value="A"> A</label>
+        <label><input type="checkbox" name="q3" value="B"> B</label>
+        <label><input type="checkbox" name="q3" value="C"> C</label>
+        <label><input type="checkbox" name="q3" value="D"> D</label>
+      </div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="question">
+      <p>04: 執行以下程式碼的輸出為何？</p>
+      <pre>a = 24
+b = 7
+ans = (a % b * 100) // 2 ** 3 - b
+print(ans)</pre>
+      <div class="options">
+        <label><input type="radio" name="q4" value="A"> A: 30</label>
+        <label><input type="radio" name="q4" value="B"> B: 30.5</label>
+        <label><input type="radio" name="q4" value="C"> C: 457</label>
+        <label><input type="radio" name="q4" value="D"> D: 語法錯誤</label>
+      </div>
+    </div>
+
+    <!-- Q5 -->
+    <div class="question">
+      <p>05: 請為以下變數指定資料類別：</p>
+      <pre>
+A: age = 12
+B: minor = False
+C: name = "David"
+D: weight = 64.5
+E: zip = "545"
+      </pre>
+      <div class="options">
+        <label><input type="checkbox" name="q5" value="A"> A: int, bool, str, float, str</label>
+        <label><input type="checkbox" name="q5" value="B"> B: bool, int, str, float, int</label>
+        <label><input type="checkbox" name="q5" value="C"> C: str, bool, str, int, int</label>
+      </div>
+    </div>
+
+    <!-- Q6 -->
+    <div class="question">
+      <p>06: 請問下列何者正確？</p>
+      <pre>
+01  age = input("Enter your age:  ")
+02  year = input("Enter the four digit year:  ")
+03  born = eval(year) - eval(age)
+04  message = "You were born in  " + str(born)
+05  print(message)
+      </pre>
+      <div class="options">
+        <label><input type="radio" name="q6" value="A"> A: 在01行中 year 的資料類型是 str</label>
+        <label><input type="radio" name="q6" value="B"> B: 在03行中 born 的資料類型是 float</label>
+        <label><input type="radio" name="q6" value="C"> C: 在04行中 message 的資料類型是 bool</label>
+      </div>
+    </div>
+
+    <!-- Q7 -->
+    <div class="question">
+      <p>07: 以下何者正確？（可複選）</p>
+      <pre>
+# Code segment 1
+x1 = "5"
+y1 = 4
+a = x1 * y1
+
+# Code segment 2
+x2 = 10
+y2 = 4
+b = x2 / y2
+
+# Code segment 3
+x3 = 5.5
+y3 = 1
+c = x3 / y3
+      </pre>
+      <div class="options">
+        <label><input type="checkbox" name="q7" value="A"> A: 執行片段1後，a 的類型為 str</label>
+        <label><input type="checkbox" name="q7" value="B"> B: 執行片段2後，b 的類型為 float</label>
+        <label><input type="checkbox" name="q7" value="C"> C: 執行片段3後，c 的類型為 int</label>
+      </div>
+    </div>
+
+    <button type="button" onclick="checkAnswers()">提交答案</button>
+  </form>
+
+  <script>
+    function checkAnswers() {
+      const correctAnswers = {
+        q1: 'C',
+        q2: 'A',
+        q3: ['B', 'D'],
+        q4: 'A',
+        q5: 'A',
+        q6: 'A',
+        q7: ['A', 'B']
+      };
+
+      const form = document.forms['quizForm'];
+
+      ['q1', 'q4', 'q5', 'q6'].forEach(q => {
+        const selected = form[q].value;
+        const options = form[q];
+        [...options].forEach(opt => {
+          opt.parentNode.className =
+            opt.value === correctAnswers[q] ? 'correct' : (opt.checked ? 'incorrect' : '');
+        });
+      });
+
+      ['q2', 'q3', 'q7'].forEach(q => {
+        const checkboxes = [...form[q]];
+        checkboxes.forEach(box => {
+          const isCorrect = correctAnswers[q].includes(box.value);
+          box.parentNode.className =
+            isCorrect && box.checked ? 'correct' :
+            !isCorrect && box.checked ? 'incorrect' : '';
+        });
+      });
+    }
+  </script>
+</body>
+</html>
